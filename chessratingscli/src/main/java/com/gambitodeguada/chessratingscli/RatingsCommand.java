@@ -5,11 +5,10 @@ import io.micronaut.core.util.StringUtils;
 import io.micronaut.http.client.BlockingHttpClient;
 import io.micronaut.http.client.DefaultHttpClientConfiguration;
 import io.micronaut.http.client.HttpClient;
+import io.micronaut.http.HttpStatus;
 import io.micronaut.http.client.exceptions.HttpClientException;
+import io.micronaut.http.client.exceptions.HttpClientResponseException;
 import jakarta.inject.Inject;
-import org.jsoup.Jsoup;
-import org.jsoup.nodes.Document;
-import org.jsoup.nodes.Element;
 import picocli.CommandLine.Command;
 
 import java.io.IOException;
@@ -37,7 +36,11 @@ public class RatingsCommand implements Runnable {
         }
         return compareRatings(o1.blitzRating(), o2.blitzRating());
     };
-    public static final String HTTPS_RATINGS_FIDE_COM = "https://ratings.fide.com";
+    /**
+     * Lichess mirrors the FIDE rating lists. ratings.fide.com is not queried directly because it
+     * drops connections coming from GitHub Actions runners.
+     */
+    public static final String HTTPS_LICHESS_ORG = "https://lichess.org";
     private static final Duration READ_TIMEOUT = Duration.ofSeconds(30);
     private static final int MAX_ATTEMPTS = 5;
     private static final Duration RETRY_DELAY = Duration.ofSeconds(5);
@@ -74,7 +77,7 @@ public class RatingsCommand implements Runnable {
     private List<FidePlayer> fetchPlayerRatings(List<ClubPlayer> players) {
         List<FidePlayer> ratedPlayers = new ArrayList<>();
         for (ClubPlayer player : players.stream().filter(p -> StringUtils.isNotEmpty(p.getFideid())).toList()) {
-            ratedPlayers.add(fetchPlayer(player.getFideid()));
+            ratedPlayers.add(fetchPlayer(player));
         }
         for (ClubPlayer player : players.stream().filter(p -> StringUtils.isEmpty(p.getFideid())).toList()) {
             ratedPlayers.add(new FidePlayer(player.getFullname(), null, null, null, null));
@@ -83,31 +86,38 @@ public class RatingsCommand implements Runnable {
     }
 
     /**
-     * ratings.fide.com intermittently stalls or drops connections, so each profile is retried
-     * on a fresh client (a new connection) before giving up.
+     * Fetches the player from the Lichess FIDE API, retrying transient failures on a fresh client.
+     * Players missing from the FIDE rating lists (404) are listed with their configured name and no ratings.
      */
-    private FidePlayer fetchPlayer(String fideId) {
+    private FidePlayer fetchPlayer(ClubPlayer player) {
+        String fideId = player.getFideid();
         HttpClientException lastFailure = null;
         for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
             try (HttpClient httpClient = createHttpClient()) {
                 BlockingHttpClient blockingHttpClient = httpClient.toBlocking();
-                return parseFidePlayer(blockingHttpClient.retrieve("/profile/" + fideId));
+                LichessFidePlayer lichessPlayer = blockingHttpClient.retrieve("/api/fide/player/" + fideId, LichessFidePlayer.class);
+                return new FidePlayer(lichessPlayer.name(), lichessPlayer.standard(), fideId, lichessPlayer.blitz(), lichessPlayer.rapid());
+            } catch (HttpClientResponseException e) {
+                if (e.getStatus() == HttpStatus.NOT_FOUND) {
+                    return new FidePlayer(player.getFullname(), null, fideId, null, null);
+                }
+                lastFailure = e;
             } catch (HttpClientException e) {
                 lastFailure = e;
-                System.err.println("Attempt " + attempt + "/" + MAX_ATTEMPTS + " for FIDE ID " + fideId + " failed: " + e.getMessage());
-                if (attempt < MAX_ATTEMPTS) {
-                    sleep(RETRY_DELAY.multipliedBy(attempt));
-                }
+            }
+            System.err.println("Attempt " + attempt + "/" + MAX_ATTEMPTS + " for FIDE ID " + fideId + " failed: " + lastFailure.getMessage());
+            if (attempt < MAX_ATTEMPTS) {
+                sleep(RETRY_DELAY.multipliedBy(attempt));
             }
         }
-        throw new IllegalStateException("Could not fetch the FIDE profile " + fideId + " after " + MAX_ATTEMPTS + " attempts", lastFailure);
+        throw new IllegalStateException("Could not fetch the FIDE player " + fideId + " after " + MAX_ATTEMPTS + " attempts", lastFailure);
     }
 
     private static HttpClient createHttpClient() {
         DefaultHttpClientConfiguration configuration = new DefaultHttpClientConfiguration();
         configuration.setReadTimeout(READ_TIMEOUT);
         try {
-            return HttpClient.create(new URL(HTTPS_RATINGS_FIDE_COM), configuration);
+            return HttpClient.create(new URL(HTTPS_LICHESS_ORG), configuration);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -160,37 +170,5 @@ public class RatingsCommand implements Runnable {
             return -1;
         }
         return o2Rating.compareTo(o1Rating);
-    }
-
-    public static FidePlayer parseFidePlayer(String html) {
-        Document doc = Jsoup.parse(html);
-
-        // Name and FIDE ID
-        String name = extractText(doc, "h1.player-title");
-        String fideIdRaw = extractText(doc, "p.profile-info-id");
-        String fideId = fideIdRaw.replaceAll("\\D+", ""); // Remove non-digits
-
-        // Ratings (null if "Not rated" or missing)
-        Integer standard = parseRating(doc.selectFirst(".profile-standart p"));
-        Integer rapid = parseRating(doc.selectFirst(".profile-rapid p"));
-        Integer blitz = parseRating(doc.selectFirst(".profile-blitz p"));
-
-        return new FidePlayer(name, standard, fideId, blitz, rapid);
-    }
-
-    private static String extractText(Document doc, String selector) {
-        Element el = doc.selectFirst(selector);
-        return el != null ? el.text().trim() : "";
-    }
-
-    private static Integer parseRating(Element el) {
-        if (el == null) return null;
-        String text = el.text().trim();
-        if (text.equalsIgnoreCase("Not rated") || text.isEmpty()) return null;
-        try {
-            return Integer.parseInt(text);
-        } catch (NumberFormatException e) {
-            return null;
-        }
     }
 }

@@ -11,7 +11,6 @@ repositories {
 }
 
 dependencies {
-    implementation("org.jsoup:jsoup:1.16.1")
     annotationProcessor("info.picocli:picocli-codegen")
     annotationProcessor("io.micronaut.serde:micronaut-serde-processor")
     implementation("info.picocli:picocli")
