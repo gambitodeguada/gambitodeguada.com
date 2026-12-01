@@ -3,7 +3,9 @@ package com.gambitodeguada.chessratingscli;
 import io.micronaut.configuration.picocli.PicocliRunner;
 import io.micronaut.core.util.StringUtils;
 import io.micronaut.http.client.BlockingHttpClient;
+import io.micronaut.http.client.DefaultHttpClientConfiguration;
 import io.micronaut.http.client.HttpClient;
+import io.micronaut.http.client.exceptions.HttpClientException;
 import jakarta.inject.Inject;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
@@ -16,6 +18,7 @@ import java.net.URL;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -35,12 +38,16 @@ public class RatingsCommand implements Runnable {
         return compareRatings(o1.blitzRating(), o2.blitzRating());
     };
     public static final String HTTPS_RATINGS_FIDE_COM = "https://ratings.fide.com";
+    private static final Duration READ_TIMEOUT = Duration.ofSeconds(30);
+    private static final int MAX_ATTEMPTS = 5;
+    private static final Duration RETRY_DELAY = Duration.ofSeconds(5);
 
     @Inject
     List<ClubPlayer> players;
 
     public static void main(String[] args) throws Exception {
-        PicocliRunner.run(RatingsCommand.class, args);
+        // execute (unlike run) reports a non-zero exit code when the command throws, so CI fails visibly
+        System.exit(PicocliRunner.execute(RatingsCommand.class, args));
     }
 
     public void run() {
@@ -65,24 +72,54 @@ public class RatingsCommand implements Runnable {
     }
 
     private List<FidePlayer> fetchPlayerRatings(List<ClubPlayer> players) {
-        try (HttpClient httpClient = HttpClient.create(new URL(HTTPS_RATINGS_FIDE_COM))) {
-            BlockingHttpClient blockingHttpClient = httpClient.toBlocking();
-            List<FidePlayer> ratedPlayers = new ArrayList<>();
-            for (ClubPlayer player : players.stream().filter(p -> StringUtils.isNotEmpty(p.getFideid())).toList()) {
-                ratedPlayers.add(fetchPlayer(blockingHttpClient, player.getFideid()));
+        List<FidePlayer> ratedPlayers = new ArrayList<>();
+        for (ClubPlayer player : players.stream().filter(p -> StringUtils.isNotEmpty(p.getFideid())).toList()) {
+            ratedPlayers.add(fetchPlayer(player.getFideid()));
+        }
+        for (ClubPlayer player : players.stream().filter(p -> StringUtils.isEmpty(p.getFideid())).toList()) {
+            ratedPlayers.add(new FidePlayer(player.getFullname(), null, null, null, null));
+        }
+        return ratedPlayers;
+    }
+
+    /**
+     * ratings.fide.com intermittently stalls or drops connections, so each profile is retried
+     * on a fresh client (a new connection) before giving up.
+     */
+    private FidePlayer fetchPlayer(String fideId) {
+        HttpClientException lastFailure = null;
+        for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+            try (HttpClient httpClient = createHttpClient()) {
+                BlockingHttpClient blockingHttpClient = httpClient.toBlocking();
+                return parseFidePlayer(blockingHttpClient.retrieve("/profile/" + fideId));
+            } catch (HttpClientException e) {
+                lastFailure = e;
+                System.err.println("Attempt " + attempt + "/" + MAX_ATTEMPTS + " for FIDE ID " + fideId + " failed: " + e.getMessage());
+                if (attempt < MAX_ATTEMPTS) {
+                    sleep(RETRY_DELAY.multipliedBy(attempt));
+                }
             }
-            for (ClubPlayer player : players.stream().filter(p -> StringUtils.isEmpty(p.getFideid())).toList()) {
-                ratedPlayers.add(new FidePlayer(player.getFullname(), null, null, null, null));
-            }
-            return ratedPlayers;
+        }
+        throw new IllegalStateException("Could not fetch the FIDE profile " + fideId + " after " + MAX_ATTEMPTS + " attempts", lastFailure);
+    }
+
+    private static HttpClient createHttpClient() {
+        DefaultHttpClientConfiguration configuration = new DefaultHttpClientConfiguration();
+        configuration.setReadTimeout(READ_TIMEOUT);
+        try {
+            return HttpClient.create(new URL(HTTPS_RATINGS_FIDE_COM), configuration);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
     }
 
-    private FidePlayer fetchPlayer(BlockingHttpClient blockingHttpClient, String fideId) {
-        String html = blockingHttpClient.retrieve("/profile/" + fideId);
-        return parseFidePlayer(html);
+    private static void sleep(Duration duration) {
+        try {
+            Thread.sleep(duration);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new IllegalStateException("Interrupted while waiting to retry", e);
+        }
     }
 
     private String markdownTable(List<FidePlayer> players) {
