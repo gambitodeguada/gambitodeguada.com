@@ -8,9 +8,9 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | # | **Jugador** | **Puntuación** | **Partidas** | **Media** | **DE** | **KS** | **SB** | **WIN** |
 |---|-------------|----------------|--------------|-----------|--------|--------|--------|---------|
-| 1 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
-| 2 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3              | 3            | 1.5       |        | 0      | 2.5    | 3       |
-| 3 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 2              | 2            | 1         |        | 1      | 4.5    | 2       |
+| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 3              | 3            | 1.5       |        | 2      | 7.5    | 3       |
+| 2 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
+| 3 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
 | 4 | [Corral Ruano, Roberto](https://ratings.fide.com/profile/523004410) | 1.5            | 4            | -0.5      |        | 0      | 1.25   | 1       |
 | 5 | [Del Amo Caballero, Sergio](https://ratings.fide.com/profile/535004274) | 1              | 4            | -1        | 1      | 0      | 1      | 1       |
 | 6 | [Carballido Mateo, Ignacio](https://ratings.fide.com/profile/22237852) | 1              | 4            | -1        | 0      | 0      | 1.5    | 1       |
@@ -73,7 +73,7 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | **Mesa** | **Blancas** | **Resultado** | **Negras** |
 |----------|-------------|---------------|------------|
-| 1 | Urosa Lozano, Javier | ... | García Manzanares, Mariano |
+| 1 | Urosa Lozano, Javier | 1 - 0 | García Manzanares, Mariano |
 | 2 | Magán González, Alberto | ... | Corral Ruano, Roberto |
 | 4 | Alonso Palazón, Jesús | ... | Carballido Mateo, Ignacio |
 | 5 | Díaz Martín, Javier – | - / + | Del Amo Caballero, Sergio |
