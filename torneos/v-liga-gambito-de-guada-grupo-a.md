@@ -8,13 +8,13 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | # | **Jugador** | **Puntuación** | **Partidas** | **Media** | **DE** | **KS** | **SB** | **WIN** |
 |---|-------------|----------------|--------------|-----------|--------|--------|--------|---------|
-| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 3              | 3            | 1.5       |        | 2      | 7.5    | 3       |
+| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 4              | 4            | 2         |        | 2      | 8      | 4       |
 | 2 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
 | 3 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
 | 4 | [Corral Ruano, Roberto](https://ratings.fide.com/profile/523004410) | 1.5            | 4            | -0.5      |        | 0      | 1.25   | 1       |
 | 5 | [Del Amo Caballero, Sergio](https://ratings.fide.com/profile/535004274) | 1              | 4            | -1        | 1      | 0      | 1      | 1       |
 | 6 | [Carballido Mateo, Ignacio](https://ratings.fide.com/profile/22237852) | 1              | 4            | -1        | 0      | 0      | 1.5    | 1       |
-| 7 | [Alonso Palazón, Jesús](https://ratings.fide.com/profile/535072300) | 0.5            | 3            | -1        |        | 0      | 0.75   | 0       |
+| 7 | [Alonso Palazón, Jesús](https://ratings.fide.com/profile/535072300) | 0.5            | 4            | -1.5      |        | 0      | 0.75   | 0       |
 | – | [Díaz Martín, Javier](https://ratings.fide.com/profile/535072288) – | –              | –            | –         | –      | –      | –      | –       |
 {: .liga-descensos}
 
@@ -64,7 +64,7 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | **Mesa** | **Blancas** | **Resultado** | **Negras** |
 |----------|-------------|---------------|------------|
-| 1 | Alonso Palazón, Jesús | ... | Urosa Lozano, Javier |
+| 1 | Alonso Palazón, Jesús | 0 - 1 | Urosa Lozano, Javier |
 | 3 | Del Amo Caballero, Sergio | 0 - 1 | Magán González, Alberto |
 | 4 | Corral Ruano, Roberto | ... | García Manzanares, Mariano |
 | 5 | Carballido Mateo, Ignacio | + / - | Díaz Martín, Javier – |
