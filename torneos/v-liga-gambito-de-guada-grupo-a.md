@@ -8,9 +8,9 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | # | **Jugador** | **Puntuación** | **Partidas** | **Media** | **DE** | **KS** | **SB** | **WIN** |
 |---|-------------|----------------|--------------|-----------|--------|--------|--------|---------|
-| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 4              | 4            | 2         |        | 2      | 8      | 4       |
-| 2 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
-| 3 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3              | 4            | 1         |        | 0      | 2.5    | 3       |
+| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 4              | 4            | 2         |        | 2      | 9      | 4       |
+| 2 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3.5            | 5            | 1         | 0.5    | 0.5    | 4.25   | 3       |
+| 3 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3.5            | 5            | 1         | 0.5    | 0.5    | 4.25   | 3       |
 | 4 | [Corral Ruano, Roberto](https://ratings.fide.com/profile/523004410) | 1.5            | 4            | -0.5      |        | 0      | 1.25   | 1       |
 | 5 | [Del Amo Caballero, Sergio](https://ratings.fide.com/profile/535004274) | 1              | 4            | -1        | 1      | 0      | 1      | 1       |
 | 6 | [Carballido Mateo, Ignacio](https://ratings.fide.com/profile/22237852) | 1              | 4            | -1        | 0      | 0      | 1.5    | 1       |
@@ -84,7 +84,7 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 |----------|-------------|---------------|------------|
 | 1 | Carballido Mateo, Ignacio | ... | Urosa Lozano, Javier |
 | 2 | Del Amo Caballero, Sergio | ... | Alonso Palazón, Jesús |
-| 4 | García Manzanares, Mariano | ... | Magán González, Alberto |
+| 4 | García Manzanares, Mariano | ½-½ | Magán González, Alberto |
 | 5 | Corral Ruano, Roberto | + / - | Díaz Martín, Javier – |
 
 ## Información del Torneo
