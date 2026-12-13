@@ -6,7 +6,7 @@ categories: torneos
 gallery_path: assets/2026-12-ii-torneo-ajedrez-en-femenino
 gallery_thumb_dir: s
 gallery_full_dir: l
-description: "Alejandra Yáñez Muñoz gana el II Torneo Ajedrez en Femenino con 4,5 puntos de 5. María Alejandra Muñoz termina segunda con la misma puntuación. 23 jugadoras en el Espacio Tyce de Guadalajara."
+description: "Alejandra Yáñez Muñoz gana el II Torneo Ajedrez en Femenino con 4,5 puntos de 5. María Alejandra Muñoz termina segunda. Mercedes Fernández Calvet se lleva el trofeo de veteranas y Danna Valentina Piccone Uribe el de sub-18."
 ---
 
 El domingo 13 de diciembre de 2026, de 10:00 a 13:00, se celebró en el Espacio Tyce de Guadalajara el [II Torneo Ajedrez en Femenino]({% link torneos/ii-torneo-ajedrez-en-femenino.md %}), organizado por el Club Ajedrez Gambito de Guada con la colaboración del [Ayuntamiento de Guadalajara](https://www.guadalajara.es/). El torneo forma parte del programa [Ajedrez en Femenino](/ajedrez-en-femenino) y continúa la [primera edición]({% link _posts/2025-12-14-i-torneo-ajedrez-en-femenino.md %}), disputada hace un año en la misma sede.
@@ -21,7 +21,7 @@ Participaron 23 jugadoras en un sistema suizo a 5 rondas, a un ritmo de 10 minut
 
 Alejandra Yáñez Muñoz y María Alejandra Muñoz terminaron empatadas a 4,5 puntos de 5. Se enfrentaron en la tercera ronda y hicieron tablas, y el resto de desempates publicados también coincide: Buchholz recortado 14, Buchholz 16, Sonneborn-Berger 13,75, progresivo 13,5, enfrentamiento directo 0,5 y 4 victorias. La [clasificación oficial](https://app.chesstournament64.com/public/tournaments/22/) sitúa primera a Alejandra Yáñez Muñoz y segunda a María Alejandra Muñoz.
 
-Tercera fue María Deseada Malfeito Natividad, de Cabanillas 4 Torres, con 4 puntos. María Mercedes Fernández Calvet, también de Cabanillas 4 Torres y ganadora de la primera edición, y Danna Valentina Piccone Uribe, de UNED Guadalajara, completaron las cinco primeras con 3,5 puntos. En la última ronda, María Alejandra Muñoz venció a Mercedes Fernández.
+Tercera fue María Deseada Malfeito Natividad, de Cabanillas 4 Torres, con 4 puntos. María Mercedes Fernández Calvet, también de Cabanillas 4 Torres y ganadora de la primera edición, terminó cuarta con 3,5 puntos y se llevó el trofeo de veteranas. Danna Valentina Piccone Uribe, de UNED Guadalajara, fue quinta con 3,5 y ganó el de sub-18. En la última ronda, María Alejandra Muñoz venció a Mercedes Fernández.
 
 ![Jugadoras del II Torneo Ajedrez en Femenino durante las partidas en el Espacio Tyce](/assets/2026-12-ii-torneo-ajedrez-en-femenino/m/02-partidas.jpeg)
 
@@ -63,13 +63,27 @@ El orden es el de la clasificación oficial. A igualdad de puntos deciden, por e
 
 ## Entrega de trofeos
 
-Al final del torneo se entregaron los trofeos de las [bases]({% link torneos/ii-torneo-ajedrez-en-femenino.md %}#premios): los tres de la categoría absoluta, el de veteranas (mayores de 60 años) y los tres de sub-18. La clasificación pública no recoge las edades, así que aquí consta el podio de la general.
+Al final del torneo se entregaron los siete trofeos de las [bases]({% link torneos/ii-torneo-ajedrez-en-femenino.md %}#premios). Esta es la relación oficial de premiadas.
 
 ### Categoría absoluta
 
-- **1.er Premio** Alejandra Yáñez Muñoz
-- **2.º Premio** María Alejandra Muñoz
-- **3.er Premio** María Deseada Malfeito Natividad
+- **1.er Premio** Alejandra Yáñez Muñoz (1.ª, 4,5 puntos)
+- **2.º Premio** María Alejandra Muñoz (2.ª, 4,5 puntos)
+- **3.er Premio** María Deseada Malfeito Natividad (3.ª, 4 puntos)
+
+### Categoría veteranas
+
+Nacidas en 1971 o antes.
+
+- **1.er Premio** María Mercedes Fernández Calvet (4.ª, 3,5 puntos)
+
+### Categoría sub-18
+
+Nacidas en 2008 o después.
+
+- **1.er Premio** Danna Valentina Piccone Uribe (5.ª, 3,5 puntos)
+- **2.º Premio** Sara Pérez Olmeda (9.ª, 3 puntos)
+- **3.er Premio** Raquel Santamaría García (10.ª, 3 puntos)
 
 ![Premiadas del II Torneo Ajedrez en Femenino con sus trofeos, delante del roll-up del Club Ajedrez Gambito de Guada](/assets/2026-12-ii-torneo-ajedrez-en-femenino/m/04-premiadas.jpeg)
 
