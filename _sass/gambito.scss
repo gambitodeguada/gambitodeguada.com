@@ -48,3 +48,89 @@ table.liga-descensos tbody tr:nth-last-child(-n+3) {
 table.liga-ascensos tbody tr:nth-child(-n+3) {
   background-color: #dcf5dc;
 }
+$standings-pos-width: 3.25rem;
+$standings-name-width: 9.5rem;
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: $spacing-unit;
+}
+.table-scroll table {
+  margin-bottom: 0;
+  width: max-content;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.table-scroll th,
+.table-scroll td {
+  box-sizing: border-box;
+  white-space: nowrap;
+  padding-left: 0.45rem;
+  padding-right: 0.45rem;
+}
+.table-scroll th:nth-child(-n+3),
+.table-scroll td:nth-child(-n+3) {
+  white-space: normal;
+}
+.table-scroll th:nth-child(3),
+.table-scroll td:nth-child(3) {
+  width: 8.5rem;
+  min-width: 8.5rem;
+  max-width: 8.5rem;
+}
+.table-scroll th:nth-child(-n+2),
+.table-scroll td:nth-child(-n+2) {
+  position: sticky;
+}
+.table-scroll th:nth-child(1),
+.table-scroll td:nth-child(1) {
+  left: 0;
+  width: $standings-pos-width;
+  min-width: $standings-pos-width;
+  max-width: $standings-pos-width;
+  z-index: 2;
+}
+.table-scroll th:nth-child(2),
+.table-scroll td:nth-child(2) {
+  left: $standings-pos-width;
+  width: $standings-name-width;
+  min-width: $standings-name-width;
+  max-width: $standings-name-width;
+  z-index: 1;
+}
+.table-scroll thead th:nth-child(-n+2) {
+  z-index: 3;
+  background-color: lighten($grey-color-light, 3%);
+}
+.table-scroll td:nth-child(-n+2) {
+  background-color: $background-color;
+}
+.table-scroll tr:nth-child(even) td:nth-child(-n+2) {
+  background-color: lighten($grey-color-light, 6%);
+}
+@media screen and (min-width: 800px) {
+  .table-scroll table {
+    width: 100%;
+  }
+  .table-scroll th:nth-child(-n+2),
+  .table-scroll td:nth-child(-n+2),
+  .table-scroll th:nth-child(3),
+  .table-scroll td:nth-child(3) {
+    position: static;
+    left: auto;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    z-index: auto;
+  }
+}
+@media screen and (max-width: 380px) {
+  .table-scroll th:nth-child(-n+2),
+  .table-scroll td:nth-child(-n+2) {
+    position: static;
+    left: auto;
+    z-index: auto;
+  }
+}

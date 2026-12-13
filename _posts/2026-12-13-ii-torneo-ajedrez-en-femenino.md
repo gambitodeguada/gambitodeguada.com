@@ -31,33 +31,39 @@ Noa del Amo Galve, del Gambito de Guada, terminó 11.ª con 3 puntos de 5. Perdi
 
 ## Clasificación final
 
-| Pos | Nombre | Club | Puntos | Rondas | BH-C1 | BH | SB |
-|----:|--------|------|-------:|-------:|------:|---:|---:|
-| 1 | Yáñez Muñoz, Alejandra | | 4.5 | 5 | 14 | 16 | 13.75 |
-| 2 | Muñoz, María Alejandra | | 4.5 | 5 | 14 | 16 | 13.75 |
-| 3 | Malfeito Natividad, María Deseada | Cabanillas 4 Torres | 4 | 5 | 11.5 | 12.5 | 9 |
-| 4 | Fernández Calvet, María Mercedes | Cabanillas 4 Torres | 3.5 | 5 | 14 | 15 | 8.75 |
-| 5 | Piccone Uribe, Danna Valentina | UNED Guadalajara | 3.5 | 5 | 13 | 15 | 8.75 |
-| 6 | Chaves Cebrián, Fínibus | El Alfil Callejero | 3 | 5 | 15 | 16 | 7 |
-| 7 | García Calvo, Raquel | Cabanillas 4 Torres | 3 | 5 | 14.5 | 16.5 | 8 |
-| 8 | Gutiérrez Alonso, Rebeca | | 3 | 5 | 13.5 | 14.5 | 6 |
-| 9 | Pérez Olmeda, Sara | | 3 | 5 | 11 | 13 | 7 |
-| 10 | Santamaría García, Raquel | Cabanillas 4 Torres | 3 | 5 | 11 | 13 | 7 |
-| 11 | Del Amo Galve, Noa | Gambito de Guada | 3 | 5 | 10 | 11 | 5 |
-| 12 | Mayoral Asensio, Cristina | | 3 | 5 | 9.5 | 10.5 | 4 |
-| 13 | Martínez Gastelu, Vane | Cabanillas 4 Torres | 2 | 5 | 13 | 14 | 3 |
-| 14 | García-Sisniega Villaverde, Sandra Mercedes | | 2 | 5 | 12 | 14 | 4 |
-| 15 | Díaz Ciruelo, Sara | | 2 | 5 | 11.5 | 12.5 | 3 |
-| 16 | Da Costa, Tatiana | | 2 | 5 | 11.5 | 12.5 | 3 |
-| 17 | Polo, Valeria María | | 2 | 5 | 10.5 | 11.5 | 3 |
-| 18 | Schefle, Verónica María | | 2 | 5 | 9 | 10 | 3 |
-| 19 | Zamora Benito, Julia | | 2 | 4 | 7 | 9 | 2 |
-| 20 | Mazariegos Cristales, Mónica María | Gambito curso de ajedrez | 1 | 5 | 11.5 | 12.5 | 1 |
-| 21 | Lemus Mazariegos, Zoe | | 1 | 5 | 11 | 12 | 1 |
-| 22 | Tovar Terbullino, Graciela | El Alfil Callejero | 1 | 5 | 8 | 9 | 1 |
-| 23 | Ciruelo Monge, Ana Belén | | 1 | 5 | 8 | 9 | 1 |
-| 24 | Garavito Pérez, Luciana Sabina | | 0 | 0 | 0 | 0 | 0 |
-| 25 | Martínez Fernández, Ángeles | | 0 | 0 | 0 | 0 | 0 |
+<div class="table-scroll" markdown="1">
+
+| Pos | Nombre | Club | Puntos | Rondas | BH-C1 | BH | SB | PS | DE | WON |
+|----:|--------|------|-------:|-------:|------:|---:|---:|---:|---:|----:|
+| 1 | Yáñez Muñoz, Alejandra | | 4.5 | 5 | 14 | 16 | 13.75 | 13.5 | 0.5 | 4 |
+| 2 | Muñoz, María Alejandra | | 4.5 | 5 | 14 | 16 | 13.75 | 13.5 | 0.5 | 4 |
+| 3 | Malfeito Natividad, María Deseada | Cabanillas 4 Torres | 4 | 5 | 11.5 | 12.5 | 9 | 13 | | 4 |
+| 4 | Fernández Calvet, María Mercedes | Cabanillas 4 Torres | 3.5 | 5 | 14 | 15 | 8.75 | 12.5 | | 3 |
+| 5 | Piccone Uribe, Danna Valentina | UNED Guadalajara | 3.5 | 5 | 13 | 15 | 8.75 | 11.5 | | 3 |
+| 6 | Chaves Cebrián, Fínibus | El Alfil Callejero | 3 | 5 | 15 | 16 | 7 | 10 | | 3 |
+| 7 | García Calvo, Raquel | Cabanillas 4 Torres | 3 | 5 | 14.5 | 16.5 | 8 | 10 | | 3 |
+| 8 | Gutiérrez Alonso, Rebeca | | 3 | 5 | 13.5 | 14.5 | 6 | 10 | | 3 |
+| 9 | Pérez Olmeda, Sara | | 3 | 5 | 11 | 13 | 7 | 9 | | 3 |
+| 10 | Santamaría García, Raquel | Cabanillas 4 Torres | 3 | 5 | 11 | 13 | 7 | 8 | | 3 |
+| 11 | Del Amo Galve, Noa | Gambito de Guada | 3 | 5 | 10 | 11 | 5 | 6 | | 3 |
+| 12 | Mayoral Asensio, Cristina | | 3 | 5 | 9.5 | 10.5 | 4 | 9 | | 3 |
+| 13 | Martínez Gastelu, Vane | Cabanillas 4 Torres | 2 | 5 | 13 | 14 | 3 | 5 | | 2 |
+| 14 | García-Sisniega Villaverde, Sandra Mercedes | | 2 | 5 | 12 | 14 | 4 | 7 | | 2 |
+| 15 | Díaz Ciruelo, Sara | | 2 | 5 | 11.5 | 12.5 | 3 | 6 | | 2 |
+| 16 | Da Costa, Tatiana | | 2 | 5 | 11.5 | 12.5 | 3 | 5 | | 2 |
+| 17 | Polo, Valeria María | | 2 | 5 | 10.5 | 11.5 | 3 | 3 | | 1 |
+| 18 | Schefle, Verónica María | | 2 | 5 | 9 | 10 | 3 | 5 | | 1 |
+| 19 | Zamora Benito, Julia | | 2 | 4 | 7 | 9 | 2 | 5 | | 2 |
+| 20 | Mazariegos Cristales, Mónica María | Gambito curso de ajedrez | 1 | 5 | 11.5 | 12.5 | 1 | 5 | | 1 |
+| 21 | Lemus Mazariegos, Zoe | | 1 | 5 | 11 | 12 | 1 | 3 | | 1 |
+| 22 | Tovar Terbullino, Graciela | El Alfil Callejero | 1 | 5 | 8 | 9 | 1 | 4 | | 0 |
+| 23 | Ciruelo Monge, Ana Belén | | 1 | 5 | 8 | 9 | 1 | 1 | | 0 |
+| 24 | Garavito Pérez, Luciana Sabina | | 0 | 0 | 0 | 0 | 0 | 0 | | 0 |
+| 25 | Martínez Fernández, Ángeles | | 0 | 0 | 0 | 0 | 0 | 0 | | 0 |
+
+</div>
+
+Desempates, en el orden de las [bases]({% link torneos/ii-torneo-ajedrez-en-femenino.md %}#sistema-de-desempate): BH-C1 (Buchholz quitando el peor), BH (Buchholz), SB (Sonneborn-Berger), PS (progresivo), DE (enfrentamiento directo) y WON (partidas ganadas). Rondas es el número de rondas disputadas (REP en ChessTournament64).
 
 ## Entrega de trofeos
 
