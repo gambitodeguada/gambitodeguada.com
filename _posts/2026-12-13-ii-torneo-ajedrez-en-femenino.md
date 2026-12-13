@@ -13,7 +13,7 @@ El domingo 13 de diciembre de 2026, de 10:00 a 13:00, se celebró en el Espacio 
 
 ![Foto de grupo del II Torneo Ajedrez en Femenino delante del roll-up del Club Ajedrez Gambito de Guada](/assets/2026-12-ii-torneo-ajedrez-en-femenino/m/03-foto-de-grupo.jpeg)
 
-Participaron 23 jugadoras en un sistema suizo a 5 rondas, a un ritmo de 10 minutos + 3 segundos por jugada y con inscripción gratuita. En la clasificación oficial figuran 25 nombres: Luciana Sabina Garavito Pérez y Ángeles Martínez Fernández constan con 0 rondas jugadas. El árbitro principal fue el RA [Jesús Alonso Palazón](https://ratings.fide.com/profile/535072300) (FIDE 535072300) y el árbitro adjunto, el RA [Pablo Abánades García](https://ratings.fide.com/profile/535072270) (FIDE 535072270).
+Participaron 23 jugadoras en un sistema suizo a 5 rondas, a un ritmo de 10 minutos + 3 segundos por jugada y con inscripción gratuita.
 
 ![Presentación del II Torneo Ajedrez en Femenino junto a los tableros del Espacio Tyce](/assets/2026-12-ii-torneo-ajedrez-en-femenino/m/01-inauguracion.jpeg)
 
