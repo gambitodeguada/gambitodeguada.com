@@ -19,7 +19,7 @@ Participaron 23 jugadoras en un sistema suizo a 5 rondas, a un ritmo de 10 minut
 
 ## Alejandra Yáñez Muñoz, campeona
 
-Alejandra Yáñez Muñoz y María Alejandra Muñoz terminaron empatadas a 4,5 puntos de 5. Se enfrentaron en la tercera ronda y hicieron tablas, y el resto de desempates publicados también coincide: Buchholz recortado 14, Buchholz 16, Sonneborn-Berger 13,75, progresivo 13,5, enfrentamiento directo 0,5 y 4 victorias. La [clasificación oficial](https://app.chesstournament64.com/public/tournaments/22/) sitúa primera a Alejandra Yáñez Muñoz y segunda a María Alejandra Muñoz.
+Alejandra Yáñez Muñoz y María Alejandra Muñoz terminaron empatadas a 4,5 puntos de 5 tras hacer tablas entre ellas en la tercera ronda, y Alejandra Yáñez Muñoz se impuso por desempates según la [clasificación oficial](https://app.chesstournament64.com/public/tournaments/22/).
 
 Tercera fue María Deseada Malfeito Natividad, de Cabanillas 4 Torres, con 4 puntos. María Mercedes Fernández Calvet, también de Cabanillas 4 Torres y ganadora de la primera edición, terminó cuarta con 3,5 puntos y se llevó el trofeo de veteranas. Danna Valentina Piccone Uribe, de UNED Guadalajara, fue quinta con 3,5 y ganó el de sub-18. En la última ronda, María Alejandra Muñoz venció a Mercedes Fernández.
 
