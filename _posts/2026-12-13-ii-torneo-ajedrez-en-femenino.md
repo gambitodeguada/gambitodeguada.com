@@ -27,7 +27,7 @@ Tercera fue María Deseada Malfeito Natividad, de Cabanillas 4 Torres, con 4 pun
 
 ## Las jugadoras del Gambito de Guada
 
-Noa del Amo Galve, del Gambito de Guada, terminó 11.ª con 3 puntos de 5. Perdió las dos primeras rondas y sumó tres victorias seguidas en las tres últimas. Mónica María Mazariegos Cristales figura en la clasificación con el club Gambito curso de ajedrez y acabó 20.ª con 1 punto.
+Noa del Amo Galve, del Gambito de Guada, terminó 11.ª con 3 puntos de 5. Perdió las dos primeras rondas y sumó tres victorias seguidas en las tres últimas.
 
 ## Clasificación final
 
@@ -59,11 +59,7 @@ Noa del Amo Galve, del Gambito de Guada, terminó 11.ª con 3 puntos de 5. Perdi
 | 24 | Garavito Pérez, Luciana Sabina | | 0 | 0 | 0 | 0 | 0 |
 | 25 | Martínez Fernández, Ángeles | | 0 | 0 | 0 | 0 | 0 |
 
-El orden es el de la clasificación oficial. A igualdad de puntos deciden, por este orden, el Buchholz recortado (BH-C1), el Buchholz (BH) y el Sonneborn-Berger (SB).
-
 ## Entrega de trofeos
-
-Al final del torneo se entregaron los siete trofeos de las [bases]({% link torneos/ii-torneo-ajedrez-en-femenino.md %}#premios). Esta es la relación oficial de premiadas.
 
 ### Categoría absoluta
 
