@@ -51,3 +51,7 @@ defaults:
       path: "assets/2026-10-II-Open-Gambito-de-Guada/s"
     values:
       gallery: true
+  - scope:
+      path: "assets/2026-12-ii-torneo-ajedrez-en-femenino/s"
+    values:
+      gallery: true
