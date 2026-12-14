@@ -133,13 +133,13 @@ El 3º y 4º puesto se deciden en un match específico entre los dos jugadores e
 
 ### Premiación Metálico
 
-Los premios en metálico se fijan según lo que correspondería con las 24 plazas completas (240 € de recaudación, 10 € por jugador), con independencia del número final de inscritos:
+Se destina a premiación en metálico el 60% de la recaudación por cuotas de inscripción (10 € por jugador), repartido 30% / 20% / 10% del total recaudado entre el 1er, 2do y 3er clasificado. Los premios dependen del número final de inscritos.
+
+Por ejemplo, con 24 jugadores (240 € de recaudación, 144 € para premios):
 
 - 1er clasificado: 72 €
 - 2do clasificado: 48 €
 - 3er clasificado: 24 €
-
-Estas cantidades corresponden al 60% de la recaudación con 24 inscritos (144 €), repartido 30% / 20% / 10% sobre el total de la recaudación entre los tres primeros clasificados.
 
 ### Móviles y dispositivos electrónicos
 
