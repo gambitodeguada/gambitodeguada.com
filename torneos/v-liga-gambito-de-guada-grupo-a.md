@@ -8,10 +8,10 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 
 | # | **Jugador** | **Puntuación** | **Partidas** | **Media** | **DE** | **KS** | **SB** | **WIN** |
 |---|-------------|----------------|--------------|-----------|--------|--------|--------|---------|
-| 1 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 4              | 4            | 2         |        | 2      | 9      | 4       |
-| 2 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3.5            | 5            | 1         | 0.5    | 0.5    | 4.25   | 3       |
-| 3 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 3.5            | 5            | 1         | 0.5    | 0.5    | 4.25   | 3       |
-| 4 | [Corral Ruano, Roberto](https://ratings.fide.com/profile/523004410) | 1.5            | 4            | -0.5      |        | 0      | 1.25   | 1       |
+| 1 | [García Manzanares, Mariano](https://ratings.fide.com/profile/553006135) | 4.5            | 6            | 1.5       |        | 0.5    | 5.75   | 4       |
+| 2 | [Urosa Lozano, Javier](https://ratings.fide.com/profile/24536946) | 4              | 4            | 2         |        | 2      | 10     | 4       |
+| 3 | [Magán González, Alberto](https://ratings.fide.com/profile/32068131) | 3.5            | 5            | 1         |        | 0.5    | 4.75   | 3       |
+| 4 | [Corral Ruano, Roberto](https://ratings.fide.com/profile/523004410) | 1.5            | 5            | -1        |        | 0      | 1.25   | 1       |
 | 5 | [Del Amo Caballero, Sergio](https://ratings.fide.com/profile/535004274) | 1              | 4            | -1        | 1      | 0      | 1      | 1       |
 | 6 | [Carballido Mateo, Ignacio](https://ratings.fide.com/profile/22237852) | 1              | 4            | -1        | 0      | 0      | 1.5    | 1       |
 | 7 | [Alonso Palazón, Jesús](https://ratings.fide.com/profile/535072300) | 0.5            | 4            | -1.5      |        | 0      | 0.75   | 0       |
@@ -66,7 +66,7 @@ description: "Clasificación, emparejamientos y resultados del Grupo A de la V L
 |----------|-------------|---------------|------------|
 | 1 | Alonso Palazón, Jesús | 0 - 1 | Urosa Lozano, Javier |
 | 3 | Del Amo Caballero, Sergio | 0 - 1 | Magán González, Alberto |
-| 4 | Corral Ruano, Roberto | ... | García Manzanares, Mariano |
+| 4 | Corral Ruano, Roberto | 0 - 1 | García Manzanares, Mariano |
 | 5 | Carballido Mateo, Ignacio | + / - | Díaz Martín, Javier – |
 
 ### Ronda 6
