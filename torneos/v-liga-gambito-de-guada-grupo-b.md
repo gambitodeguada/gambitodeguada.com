@@ -9,13 +9,13 @@ description: "Clasificación, emparejamientos y resultados del Grupo B de la V L
 | # | **Jugador** | **Puntuación** | **Partidas** | **Media** | **DE** | **KS** | **WIN** | **SB** |
 |---|-------------|----------------|--------------|-----------|--------|--------|---------|--------|
 | 1 | [De Las Heras Fernández, Sergio](https://ratings.fide.com/profile/24514608) | 4              | 6            | 1         |        | 0      | 4       | 6      |
-| 2 | [Iglesias Ortiz, Iñaki](https://ratings.fide.com/profile/54728835) | 3              | 4            | 1         |        | 0      | 3       | 3      |
-| 3 | [Martínez Sanz, Ignacio](https://ratings.fide.com/profile/32040377) | 1.5            | 2            | 0.5       | 0.5    | 1      | 1       | 4.75   |
-| 4 | [García Pardo, Efrén](https://ratings.fide.com/profile/535072296) | 1.5            | 2            | 0.5       | 0.5    | 0      | 1       | 1.75   |
-| 5 | [Sierra Grasa, Ismael](https://ratings.fide.com/profile/94792836) | 1              | 3            | -0.5      |        | 1      | 1       | 4      |
-| 6 | [De Pablo Peña, Miguel Ángel](https://ratings.fide.com/profile/2219123) | 1              | 3            | -0.5      |        | 0      | 1       | 1      |
-| 7 | [Gómez Vázquez, Javier](https://ratings.fide.com/profile/535030240) | 1              | 3            | -0.5      |        | 0      | 1       | 1      |
-| 8 | [Gómez Resco, Javier](https://ratings.fide.com/profile/535085614) | 1              | 5            | -1.5      |        | 0      | 1       | 1      |
+| 2 | [Iglesias Ortiz, Iñaki](https://ratings.fide.com/profile/54728835) | 3              | 4            | 1         |        | 0      | 3       | 4      |
+| 3 | [Sierra Grasa, Ismael](https://ratings.fide.com/profile/94792836) | 2              | 4            | 0         |        | 1      | 2       | 5      |
+| 4 | [Martínez Sanz, Ignacio](https://ratings.fide.com/profile/32040377) | 1.5            | 2            | 0.5       | 0.5    | 1      | 1       | 4.75   |
+| 5 | [García Pardo, Efrén](https://ratings.fide.com/profile/535072296) | 1.5            | 2            | 0.5       | 0.5    | 0      | 1       | 1.75   |
+| 6 | [Gómez Resco, Javier](https://ratings.fide.com/profile/535085614) | 1              | 5            | -1.5      |        | 0      | 1       | 2      |
+| 7 | [De Pablo Peña, Miguel Ángel](https://ratings.fide.com/profile/2219123) | 1              | 4            | -1        |        | 0      | 1       | 1      |
+| 8 | [Gómez Vázquez, Javier](https://ratings.fide.com/profile/535030240) | 1              | 3            | -0.5      |        | 0      | 1       | 1      |
 {: .liga-ascensos}
 
 **Ascensos**: los tres primeros clasificados (filas en verde) ascienden al Grupo A.
@@ -62,7 +62,7 @@ description: "Clasificación, emparejamientos y resultados del Grupo B de la V L
 
 | **Mesa** | **Blancas** | **Resultado** | **Negras** |
 |----------|-------------|---------------|------------|
-| 1 | De Pablo Peña, Miguel Ángel | ... | Sierra Grasa, Ismael |
+| 1 | De Pablo Peña, Miguel Ángel | 0 - 1 | Sierra Grasa, Ismael |
 | 2 | Gómez Vázquez, Javier | ... | Martínez Sanz, Ignacio |
 | 3 | Iglesias Ortiz, Iñaki | 0 - 1 | De Las Heras Fernández, Sergio |
 | 4 | Gómez Resco, Javier | ... | García Pardo, Efrén |
