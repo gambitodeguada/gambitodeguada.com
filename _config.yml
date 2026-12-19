@@ -55,3 +55,7 @@ defaults:
       path: "assets/2026-12-ii-torneo-ajedrez-en-femenino/s"
     values:
       gallery: true
+  - scope:
+      path: "assets/2026-12-19-I-blitz-champions-league/thumbs"
+    values:
+      gallery: true
